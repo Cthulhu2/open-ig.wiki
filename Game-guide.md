@@ -47,20 +47,20 @@
 | **Gesture** | **Screen** | **Description** |
 |:------------|:-----------|:----------------|
 | Click | Any overlay screen | Click outside the overlay screen (e.g., the grayed area) to hide the overlay screen |
-| CTRL+Mouse Wheel | Starmap<br>Colony <table><thead><th> Zoom In/Out </th></thead><tbody>
-<tr><td> Mouse Wheel </td><td> Starmap<br>Colony </td><td> Scroll up/down vertically </td></tr>
-<tr><td> Mouse Wheel </td><td> Information: Planets </td><td> Move to next/previous planet </td></tr>
-<tr><td> Mouse Wheel </td><td> Information: Buildings </td><td> Move to next/previous building </td></tr>
-<tr><td> Shift+Mouse Wheel </td><td> Starmap<br>Colony </td><td> Scroll left/right horizontally </td></tr>
-<tr><td> Left Click </td><td> Minimap<br>Radar </td><td> Move viewport to the location </td></tr>
-<tr><td> Drag with right mouse button </td><td> Starmap<br>Colony </td><td> Pan the viewport </td></tr>
-<tr><td> Middle Click </td><td> Colony </td><td> Reset view to 100% zoom and center the view </td></tr>
-<tr><td> Double Click </td><td> Starmap </td><td> Go to Colony </td></tr>
-<tr><td> Shift+Right Click </td><td> Spacewar<br>Groundwar </td><td> Move to location </td></tr>
-<tr><td> Ctrl+Right Click </td><td> Spacewar<br>Groundwar </td><td> Attack target </td></tr>
-<tr><td> Right click </td><td> Starmap, Spacewar, Colony </td><td> <b>Classic mode</b>: Move to or attack enemy </td></tr>
-<tr><td> Middle button drag </td><td> Starmap, Spacewar, Colony </td><td> <b>Classic mode</b>: pan the maps </td></tr>
-<tr><td> CTRL+Middle button </td><td> Starmap, Spacewar, Colony </td><td> <b>Classic mode</b>: zoom to fit. </td></tr></tbody></table>
+| CTRL+Mouse Wheel | Starmap<br>Colony | Zoom In/Out |
+| Mouse Wheel | Starmap<br>Colony | Scroll up/down vertically |
+| Mouse Wheel | Information: Planets | Move to next/previous planet |
+| Mouse Wheel | Information: Buildings | Move to next/previous building |
+| Shift+Mouse Wheel | Starmap<br>Colony | Scroll left/right horizontally |
+| Left Click | Minimap<br>Radar | Move viewport to the location |
+| Drag with right mouse button | Starmap<br>Colony | Pan the viewport |
+| Middle Click | Colony | Reset view to 100% zoom and center the view |
+| Double Click | Starmap | Go to Colony |
+| Shift+Right Click | Spacewar<br>Groundwar | Move to location |
+| Ctrl+Right Click | Spacewar<br>Groundwar | Attack target |
+| Right click | Starmap, Spacewar, Colony | <b>Classic mode</b>: Move to or attack enemy |
+| Middle button drag | Starmap, Spacewar, Colony | <b>Classic mode</b>: pan the maps |
+| CTRL+Middle button | Starmap, Spacewar, Colony | <b>Classic mode</b>: zoom to fit. |
 
 <h1>Gameplay mechanics</h1>
 
