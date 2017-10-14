@@ -28,7 +28,7 @@ If you run into problems, crashes, translation errors, or simply want to share s
 
 Please use the [Launcher](Launcher.md) program to download the game files and keep your installment up-to-date.
 
-Download the launcher file: [open-ig-launcher.jar](http://open-ig.googlecode.com/files/open-ig-launcher.jar)
+Download the launcher file: [open-ig-launcher.jar](https://github.com/akarnokd/open-ig/raw/master/open-ig-launcher.jar)
 
 Double click on the file, or in command line, type:
 ```
