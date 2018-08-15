@@ -69,25 +69,25 @@
 In order to help manage the colonies and their needs, status icons have been introduced. These icons are visible on the starmap, on the colony and on many information screen tabs. The following table summarizes these icons and their meaning.<br>
 <br>
 <table><thead><th> <b>Icon</b> </th><th> <b>Description</b> </th></thead><tbody>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/colony-hub-icon.png' /> </td><td> Missing colony hub </td></tr>
-<tr><td><img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/colony-hub-icon-dark.png' /> </td><td> Inoperable colony hub </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/house-icon-dark.png' /> </td><td> Minor house shortage (<code>demand &lt; available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/house-icon.png' /> </td><td> Major house shortage (<code>demand &gt;= available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/energy-icon-dark.png' /> </td><td> Minor energy shortage (<code>demand &lt; available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/energy-icon.png' /> </td><td> Major energy shortage (<code>demand &gt;= available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/worker-icon-dark.png' /> </td><td> Minor worker shortage (<code>demand &lt; available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/worker-icon.png' /> </td><td> Major worker shortage (<code>demand &gt;= available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/food-icon-dark.png' /> </td><td> Minor food shortage (<code>demand &lt; available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/food-icon.png' /> </td><td> Major food shortage (<code>demand &gt;= available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/police-icon-dark.png' /> </td><td> Minor police shortage (<code>demand &lt; available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/police-icon.png' /> </td><td> Major police shortage (<code>demand &gt;= available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/hospital-icon-dark.png' /> </td><td> Minor hospital shortage (<code>demand &lt; available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/hospital-icon.png' /> </td><td> Major hospital shortage (<code>demand &gt;= available * 2</code>) </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/repair-icon-dark.png' /> </td><td> Construction in progress </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/repair-icon.png' /> </td><td> Damaged buildings </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/virus-icon.png' /> </td><td> Virus infection </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/stadium-icon.png' /> </td><td> Stadium required on human planets with <code>population &gt;= 50000</code> </td></tr>
-<tr><td> <img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/fire-icon.png' /> </td><td> Fire department required on human planets with <code>population &gt;= 30000</code> </td></tr></tbody></table>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/colony-hub-icon.png' /> </td><td> Missing colony hub </td></tr>
+<tr><td><img src='https://github.com/akarnokd/open-ig/raw/master/doc/colony-hub-icon-dark.png' /> </td><td> Inoperable colony hub </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/house-icon-dark.png' /> </td><td> Minor house shortage (<code>demand &lt; available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/house-icon.png' /> </td><td> Major house shortage (<code>demand &gt;= available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/energy-icon-dark.png' /> </td><td> Minor energy shortage (<code>demand &lt; available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/energy-icon.png' /> </td><td> Major energy shortage (<code>demand &gt;= available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/worker-icon-dark.png' /> </td><td> Minor worker shortage (<code>demand &lt; available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/worker-icon.png' /> </td><td> Major worker shortage (<code>demand &gt;= available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/food-icon-dark.png' /> </td><td> Minor food shortage (<code>demand &lt; available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/food-icon.png' /> </td><td> Major food shortage (<code>demand &gt;= available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/police-icon-dark.png' /> </td><td> Minor police shortage (<code>demand &lt; available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/police-icon.png' /> </td><td> Major police shortage (<code>demand &gt;= available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/hospital-icon-dark.png' /> </td><td> Minor hospital shortage (<code>demand &lt; available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/hospital-icon.png' /> </td><td> Major hospital shortage (<code>demand &gt;= available * 2</code>) </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/repair-icon-dark.png' /> </td><td> Construction in progress </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/repair-icon.png' /> </td><td> Damaged buildings </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/virus-icon.png' /> </td><td> Virus infection </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/stadium-icon.png' /> </td><td> Stadium required on human planets with <code>population &gt;= 50000</code> </td></tr>
+<tr><td> <img src='https://github.com/akarnokd/open-ig/raw/master/doc/fire-icon.png' /> </td><td> Fire department required on human planets with <code>population &gt;= 30000</code> </td></tr></tbody></table>
 
 <h2>Building Upgrade System</h2>
 
@@ -98,7 +98,7 @@ The <b>new Building Upgrade System</b> has been introduced to solve two problems
 
 A new panel has been added to the colony screen under the existing building information panel:<br>
 <br>
-<img src='http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-upgrade-panel.png' />
+<img src='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-upgrade-panel.png' />
 
 The user can click on the stars to upgrade a building to a certain level. You may only increase the upgrade level.<br>
 <br>
