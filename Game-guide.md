@@ -345,6 +345,7 @@ If you run into difficult situations, want to skip parts or just want to poke ar
 <tr><td> CTRL+SHIFT+J </td><td> All known races will demand 1000 credits (debug) </td></tr>
 <tr><td> CTRL+SHIFT+W </td><td> Destroy enemy ships during spacewar (except Traders) </td></tr>
 <tr><td> CTRL+K</td><td> Black marked restock immediately</td></tr>
+<tr><td> CTRL+SHIFT+C</td><td> Toggle deployment indicators (both offensive and defensive) in the planet screen.</td></tr>
 </tbody></table>
 
 
