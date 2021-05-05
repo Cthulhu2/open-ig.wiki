@@ -36,38 +36,4 @@ java -jar open-ig-launcher.jar
 ```
 
 # About the author #
-I'm a Ph.D student specializing in Production Informatics, Supply Chains and Manufacturing Execution Systems.
-
-#Table of contents
-
-  * Magyar lapok
-    * [FrontPageHU Főlap]
-  * [Introduction Introduction]
-  * [Install Install instructions]
-  * [Game_Notes Release notes]
-  * [Screenshots Screenshots]
-  * [ProjectPlan2012 Project plans]
-  * [NewsArchive News archive]
-  * [GameGuide Game guide]
-    * [GameGuide#Gameplay_tips Tips]
-    * [GameGuide#Mouse_and_keyboard Controls]
-    * [GameGuide#Gameplay_mechanics Mechanics]
-    * [ScreenTutorial Screens]
-    * [Missions Missions]
-    * [Achievements Achievements]
-  * [DeveloperGuide Developer Guide]
-  * [CampaignEditor Campaign Editor]
-  * Downloadable content
-    * [DLC_IG_2 Imperium Galactica 2]
-  * Other utilities
-    * [AnimPlay AnimPlay]
-    * [Testbed The development testbed]
-      * [Testbed_Notes Release notes]
-    * [Launcher The Launcher]
-      * [Launcher_Notes Release notes]
-    * [MapEditor The Map Editor]
-      * [MapEditor_Notes Release notes]
-  * [Questions Questions & Answers]
-    * [LegalFAQ Legal FAQ]
-    * [Typical_Issues Typical Issues]
-  * [Credits Credits]
+I have a Ph.D in Engineering Sciences and I'm specializing in Production Informatics, Supply Chains and Manufacturing Execution Systems.
