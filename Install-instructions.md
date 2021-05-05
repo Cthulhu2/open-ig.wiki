@@ -12,7 +12,7 @@ This page details the manual installation instructions for Open Imperium Galacti
 
 [Upgrade 2014-12-17-a-2](https://googledrive.com/host/0B4T7ZW3brESKeU1jWnpqMGVnZ0k/open-ig-upgrade-20141217a2.zip)
 
-[open-ig-0.95.204.jar](https://googledrive.com/host/0B4T7ZW3brESKeU1jWnpqMGVnZ0k/open-ig-0.95.204.jar)
+[open-ig-0.95.218.jar](https://googledrive.com/host/0B4T7ZW3brESKeU1jWnpqMGVnZ0k/open-ig-0.95.218.jar)
 
 2) Download the game resource files (1.3 GB!):
 
@@ -42,13 +42,13 @@ This page details the manual installation instructions for Open Imperium Galacti
 <br>
 4) Run the game:<br>
 <br>
-<ul><li>double click on <code>open-ig-0.95.204.jar</code>, or<br>
+<ul><li>double click on <code>open-ig-0.95.218.jar</code>, or<br>
 </li><li>run the following command line:</li></ul>
 
-<pre><code>java -Xmx832M -jar open-ig-0.95.204.jar -memonce<br>
+<pre><code>java -Xmx832M -jar open-ig-0.95.218.jar -memonce<br>
 </code></pre>
 
 <ul><li>create a shell script/batch file and put in:</li></ul>
 
-<pre><code>javaw -Xmx832M -jar open-ig-0.95.204.jar -memonce<br>
+<pre><code>javaw -Xmx832M -jar open-ig-0.95.218.jar -memonce<br>
 </code></pre>
