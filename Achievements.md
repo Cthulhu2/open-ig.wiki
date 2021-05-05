@@ -34,7 +34,7 @@ Earned after the defenth Thorin mission (M5) in level 1 after the promotion cuts
 
 ## Influenza no more <font color='red'>(Campaign)</font> ##
 
-**You souccessfully eliminated the source of the virus infection**
+**You successfully eliminated the source of the virus infection**
 
 Earned in level 2 after destroying the virus carriers (M14).
 
