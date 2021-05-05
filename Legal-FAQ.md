@@ -38,7 +38,19 @@ No. The original was not put into public domain at all. Downloading the images f
 
 ## But at least the original can be bought (again)? ##
 
-I have no definite information on this, but I have doubts due technical reasons. We saw a few old games sold on GOG and similar sites which use DosBox or emulation. This could give some hope, but my own experience - and the fact Open-IG exists - is that it is quite hard to get the original working properly and consistently.
+~~I have no definite information on this, but I have doubts due technical reasons. We saw a few old games sold on GOG and similar sites which use DosBox or emulation. This could give some hope, but my own experience - and the fact Open-IG exists - is that it is quite hard to get the original working properly and consistently.~~
+
+Yes, both IG1 and IG2 was released on both Steam and GOG by the current owner, THQ Nordic:
+
+- https://store.steampowered.com/app/573790/Imperium_Galactica/
+- https://store.steampowered.com/app/490370/Imperium_Galactica_II/
+- https://www.gog.com/game/imperium_galactica
+- https://www.gog.com/game/imperium_galactica_ii_alliances
+
+In addition, IG2 got a mobile release:
+
+- https://play.google.com/store/apps/details?id=com.digitalreality.ig2
+- https://apps.apple.com/us/app/imperium-galactica-ii/id1127374854?mt=12
 
 # Open-IG as open-source software #
 
