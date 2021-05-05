@@ -6,7 +6,7 @@ The aim of this Map Editor program is to help convert the original surface and b
 
 # System Requirements #
 
-  * Java JRE version 6 or later (Java 7 preferred, see https://jdk7.dev.java.net/ ).
+  * Java JRE version 7 or later (Java 8 preferred).
   * 384 MB of memory (512 MB or more preferred)
   * 3MB disk space for the pack, 1.2 GB for the Open-IG resource files.
 
