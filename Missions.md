@@ -5,7 +5,7 @@
 # Level 1: Lieutenant #
 ## Mission 1 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Rebuild Achilles
 
@@ -15,7 +15,7 @@ Failure condition: Achilles gets destroyed. **Fired!**
 
 ## Mission 2 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Protect the random trader ships from pirates
 
@@ -41,7 +41,7 @@ Remark: interleaved with Mission 3 and 4
 
 ## Mission 3 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Escort a cargo ship "Transport"
 
@@ -55,7 +55,7 @@ Remark: Pirate attack near San Sterling
 
 ## Mission 4 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Resolve pirate battle near Naxos
 
@@ -69,7 +69,7 @@ Remark: the single "Rebel" pirate ship will be your ally in the battle.
 
 ## Mission 5 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Cover the Thorin's retreat from Garthog forces
 
@@ -93,7 +93,7 @@ Remark: if you saved the pirate in Mission 4, you get single-time help in the de
 
 ## Mission 6 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 1
 
@@ -110,7 +110,7 @@ Failure condition: Achilles taken by Garthog. **Fired!**
 
 ## Mission 7 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 ### Task 1 ###
 
@@ -133,7 +133,7 @@ Reward: Good relations with FreeTraders later on in the game
 
 ## Mission 8 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 3
 
@@ -145,7 +145,7 @@ Notes:
 
 ## Mission 9 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence 4:
 
@@ -162,7 +162,7 @@ Video: san\_sterling\_smuggler, san\_sterling\_smuggler\_killed, merchant\_in
 
 ## Mission 10 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 5
 
@@ -179,7 +179,7 @@ Notes:
 
 ## Mission 11 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 6
 
@@ -195,7 +195,7 @@ Notes:
 
 ## Mission 12 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 7
 
@@ -229,7 +229,7 @@ Subsequent virus infection, unless reported to colonel
 
 ## Mission 13 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 9
 
@@ -248,7 +248,7 @@ Notes:
 
 ## Mission 14 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Sequence: 10
 
@@ -263,7 +263,7 @@ Notes:
 
 ## Mission 15 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Notes:
   * See spy movie
@@ -271,7 +271,7 @@ Notes:
 
 ## Mission 16 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Escort money carrier
 
@@ -284,7 +284,7 @@ video: flagship\_arrival (maybe swap with Benson's video, as this is not a flags
 
 ## Mission 17 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Stop the stolen prototype
 
@@ -303,7 +303,7 @@ Notes:
 
 ## Mission 18 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Defeat the Garthogs
 
@@ -313,7 +313,7 @@ Objective: Capture Garthog N
 
 ## Mission 19 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Blockade of Zeuson
 
@@ -329,7 +329,7 @@ Video: take\_prisoner
 
 ## Mission 20 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Talk to Brian
 
@@ -338,7 +338,7 @@ Notes:
 
 ## Mission 21 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Escort prototype
 
@@ -356,7 +356,7 @@ Notes:
 
 ## Mission 22 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: build, research, colonize
 
@@ -366,7 +366,7 @@ Reward: Promotion to Grand admiral
 
 ## Mission 23 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 ### Task 1 ###
 Objective: Talk to the doctor in the Bar
@@ -380,7 +380,7 @@ Notes:
 
 ## Mission 24 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Make first contact with the Dargslan
 
@@ -393,7 +393,7 @@ Notes:
 
 ## Mission 25 ##
 
-Status: ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/gfx/ok.png)
+Status: ![OK](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/gfx/ok.png)
 
 Objective: Defeat the Dargslan
 
