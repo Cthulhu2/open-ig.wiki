@@ -23,7 +23,7 @@ The aim of this Map Editor program is to help convert the original surface and b
 
 ## File ##
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-file.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-file.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-file.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-file.png)
 
 The file menu contains the usual operations:
 
@@ -42,11 +42,11 @@ The file menu contains the usual operations:
 
 Brings up the **New Map** dialog.
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-filenew.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-filenew.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-filenew.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-filenew.png)
 
 The user can enter the width and height of the new map. Width and height of the map is considered as how many tiles can be placed edge-by-edge. For example:
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-filenew-tiles.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-filenew-tiles.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-filenew-tiles.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-filenew-tiles.png)
 
 has width of 3 and height of 2. The tiles are twice as wide as they are height, therefore, a square-like map has width **w** and height **2 x w**.
 
@@ -56,7 +56,7 @@ The default map size is 33 x 66 which corresponds to the original game's map siz
 
 Brings up the **Load Map** dialog.
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-open.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-open.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-open.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-open.png)
 
 The user can type in a path to the file or browse for it.
 
@@ -68,7 +68,7 @@ The dialog remembers the last filename entered.
 
 Brings up the **Save Map** dialog.
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-save.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-save.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-save.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-save.png)
 
 The user can type in a path to the file or browse for it.
 
@@ -80,7 +80,7 @@ The dialog remembers the last filename entered.
 
 Brings up the **Import a map or planet settings** dialog.
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-import.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-import.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-import.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-import.png)
 
 Import an original Imperium Galactica surface or planet.
 
@@ -101,7 +101,7 @@ The **Replace surface along with the buildings** basically loads the original pl
 Click **Import** to proceed. The dialog remembers its last settings and can be used to import maps subsequently with ease.
 
 ## Edit ##
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-edit.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-edit.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-edit.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-edit.png)
 
 The **Edit** menu contains operations for manipulating the map contents.
 
@@ -138,60 +138,60 @@ _Selection mode_ allows the user to select a rectangular region (in map coordina
 
 _Placement mode_ allows the user to place the selected surface feature or building onto the map. In this mode the placeability constraints apply, e.g. you cannot place buildings onto each other, beyond the map's edges or onto a multi-tile surface feature; you cannot place surface features beyond the map edges. Placing a multi-tile surface on another multi-tile surface removes the latter.
 
-You can toggle between these modes with F3, menu or toolbar ( ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Down24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Down24.gif) ).
+You can toggle between these modes with F3, menu or toolbar ( ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Down24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Down24.gif) ).
 
 
 ### Resize map ###
 
 Brings up the **Resize Map** dialog.
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-resize.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-resize.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-resize.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-resize.png)
 
 The user can enter the width and height of the new map. Width and height of the map is considered as how many tiles can be placed edge-by-edge. For example:
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-filenew-tiles.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-filenew-tiles.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-filenew-tiles.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-filenew-tiles.png)
 
 has width of 3 and height of 2. The tiles are twice as wide as they are height, therefore, a square-like map has width **w** and height **2 x w**.
 
 ## View ##
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-view.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-view.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-view.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-view.png)
 
 ## Language ##
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-language.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-language.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-language.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-language.png)
 
 ## Help ##
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-help.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-help.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-help.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-help.png)
 
 
 ## Toolbar ##
 
 The toolbar houses some quickly accessible operations.
 
-![http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-toolbar.png](http://open-ig.googlecode.com/svn/trunk/open-ig/doc/open-ig-mapeditor-0.4-toolbar.png)
+![https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-toolbar.png](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-0.4-toolbar.png)
 
 | _Symbol_ | _Description_ | _Menu_ | _Shortcut_ |
 |:---------|:--------------|:-------|:-----------|
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/New24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/New24.gif) | Create a new empty map with custom size | **File** / **New...** |  |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Open24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Open24.gif) | Open an existing map | **File** / **Open...** | CTRL+O |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Save24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Save24.gif) | Save the current map | **File** / **Save** | CTRL+S |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Import24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Import24.gif) | Import a surface map or planet from the original game | **File** / **Import...** |  |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/SaveAs24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/SaveAs24.gif) | Save the current map into another name or location | **File** / **Save as...** |  |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Cut24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Cut24.gif) | Cut the selected area to the clipboard with both buildings and surface features  | **Edit** / **Cut** | CTRL+X |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Copy24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Copy24.gif) | Copy the selected area to the clipboard with both buildings and surface features | **Edit** / **Copy** | CTRL+C |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Paste24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Paste24.gif) | Paste surface and building information relative to the currently selected cell | **Edit** / **Paste** | CTRL+V |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Remove24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Remove24.gif) | Remove buildings from the currently selected area | **Edit** / **Delete building** | DELETE |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Undo24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Undo24.gif) | Undo the last map editing operation | **Edit** / **Undo** | CTRL+Z |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Redo24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Redo24.gif) | Redo the last map editing operation | **Edit** / **Redo** | CTRL+Y |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Down24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Down24.gif) | Toggle between object placement mode and selection mode | **Edit** / **Object placement mode** | F3 |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Zoom24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Zoom24.gif) | Zoom back to normal level | **View** / **Zoom normal** | CTRL+NUMPAD 0 |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/ZoomIn24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/ZoomIn24.gif) | Zoom in by 10% | **View** / **Zoom in** | CTRL+NUMPAD 9 |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/ZoomOut24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/ZoomOut24.gif) | Zoom out by 10% | **View** / **Zoom out** | CTRL+NUMPAD 3 |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/TipOfTheDay24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/TipOfTheDay24.gif) | Switch to full daylight | **View** / **Zoom normal** | CTRL+NUMPAD 7 |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/TipOfTheDayDark24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/TipOfTheDayDark24.gif) | Switch to night | **View** / **Zoom normal** | CTRL+NUMPAD 1 |
-| ![http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Help24.gif](http://open-ig.googlecode.com/svn/trunk/open-ig/src/hu/openig/editors/res/Help24.gif) | Jump to this help in your default browser | **Help** / **Online help...** |  |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/New24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/New24.gif) | Create a new empty map with custom size | **File** / **New...** |  |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Open24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Open24.gif) | Open an existing map | **File** / **Open...** | CTRL+O |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Save24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Save24.gif) | Save the current map | **File** / **Save** | CTRL+S |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Import24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Import24.gif) | Import a surface map or planet from the original game | **File** / **Import...** |  |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/SaveAs24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/SaveAs24.gif) | Save the current map into another name or location | **File** / **Save as...** |  |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Cut24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Cut24.gif) | Cut the selected area to the clipboard with both buildings and surface features  | **Edit** / **Cut** | CTRL+X |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Copy24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Copy24.gif) | Copy the selected area to the clipboard with both buildings and surface features | **Edit** / **Copy** | CTRL+C |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Paste24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Paste24.gif) | Paste surface and building information relative to the currently selected cell | **Edit** / **Paste** | CTRL+V |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Remove24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Remove24.gif) | Remove buildings from the currently selected area | **Edit** / **Delete building** | DELETE |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Undo24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Undo24.gif) | Undo the last map editing operation | **Edit** / **Undo** | CTRL+Z |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Redo24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Redo24.gif) | Redo the last map editing operation | **Edit** / **Redo** | CTRL+Y |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Down24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Down24.gif) | Toggle between object placement mode and selection mode | **Edit** / **Object placement mode** | F3 |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Zoom24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Zoom24.gif) | Zoom back to normal level | **View** / **Zoom normal** | CTRL+NUMPAD 0 |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/ZoomIn24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/ZoomIn24.gif) | Zoom in by 10% | **View** / **Zoom in** | CTRL+NUMPAD 9 |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/ZoomOut24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/ZoomOut24.gif) | Zoom out by 10% | **View** / **Zoom out** | CTRL+NUMPAD 3 |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/TipOfTheDay24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/TipOfTheDay24.gif) | Switch to full daylight | **View** / **Zoom normal** | CTRL+NUMPAD 7 |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/TipOfTheDayDark24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/TipOfTheDayDark24.gif) | Switch to night | **View** / **Zoom normal** | CTRL+NUMPAD 1 |
+| ![https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Help24.gif](https://github.com/akarnokd/open-ig/raw/master/src/hu/openig/editors/res/Help24.gif) | Jump to this help in your default browser | **Help** / **Online help...** |  |
 
 
 # Panels #
@@ -217,12 +217,9 @@ The only drawback is the type of the roads to apply. In the game, the planet's p
 
 # Screenshots #
 
-<a href='http://darksideunderflow.com/images/open-ig-mapeditor-p09.png'><img width='250' height='250' src='http://darksideunderflow.com/images/open-ig-mapeditor-p09.png' /></a>
+<a href='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-p09.png'><img width='250' height='250' src='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-p09.png' /></a>
 
 
-<a href='http://darksideunderflow.com/images/open-ig-mapeditor-0.1-p07.png'><img width='250' height='250' src='http://darksideunderflow.com/images/open-ig-mapeditor-0.1-p07.png' /></a>
+<a href='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-02.png'><img width='250' height='250' src='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-02.png' /></a>
 
-
-<a href='http://karnokd.uw.hu/images/open-ig-mapeditor-02.png'><img width='250' height='250' src='http://karnokd.uw.hu/images/open-ig-mapeditor-02.png' /></a>
-
-<a href='http://karnokd.uw.hu/images/open-ig-mapeditor-01.png'><img width='250' height='250' src='http://karnokd.uw.hu/images/open-ig-mapeditor-01.png' /></a>
+<a href='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-01.png'><img width='250' height='250' src='https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-mapeditor-01.png' /></a>
