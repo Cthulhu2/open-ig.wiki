@@ -1,6 +1,6 @@
 
 
-# Map Editor Version 0.4 Introduction #
+# Introduction #
 
 The aim of this Map Editor program is to help convert the original surface and building maps convert to a version used by Open IG v0.8 and above. In addition, the tool allows creating completely new and mixed surface maps and building layouts for any further custom games. The third role is to help me develop the new planet surface rendering module.
 
@@ -12,12 +12,9 @@ The aim of this Map Editor program is to help convert the original surface and b
 
 # Installation #
 
-  * Download the JAR file and place it where the other Open-IG ZIP files are located. (See [Install Instructions](http://code.google.com/p/open-ig/wiki/Install_Instructions_08) for details on the resource files)
-  * Download any `open-ig-upgrade-*.zip` files
-  * Delete the `open-ig-config.xml` file
-  * Optionally: delete the `open-ig-mapeditor-config.xml` file
-  * Run the MapEditor by double clicking on its JAR file, or from command line: `java -Xmx512M -jar open-ig-mapeditor-0.4.jar`
-  * If you don't want to customize any settings, click Save & Run.
+The Map Editor is part of the Open-IG installation. Run the launcher and pick "Map Editor" from the dropdown menu:
+
+![img](https://github.com/akarnokd/open-ig/raw/master/doc/open-ig-launcher-mapeditor.png)
 
 # Menus #
 
