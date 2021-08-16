@@ -4,22 +4,22 @@ Open-IG attempts to reproduce the feel of the original game while fixing many bu
 
 The project contains all necessary files to run the Open Imperium Galactica standalone: there is no need for the original game's files.
 
-It should run on any platform supporting **Java 7**: e.g., Windows, Linux and Mac. You need to download the Launcher only once (unless noted otherwise). From then on, the Launcher will update the game or itself.
+It should run on any platform supporting **Java 11**: e.g., Windows, Linux and Mac. You need to download the Launcher only once (unless noted otherwise). From then on, the Launcher will update the game or itself.
 
 If you run into problems, crashes, translation errors, or simply want to share some of your ideas and suggestions, please create an [Issue](https://code.google.com/p/open-ig/issues/list). You may use **english**, **hungarian** or german language in your reports.
 
 ## System requirements ##
 ### Minimum ###
-  * Java JRE/JDK 1.7
+  * Java 11
   * Any operating system with graphical user interface
   * A mouse with scroll wheel.
-  * 768 MB RAM
+  * 832 MB RAM
   * 1.4 GB disk space
   * 1.5 GHz Dual Core CPU
 
 ### Recommended ###
-  * 64 bit operating system and Java 7
-  * 2.5 GB available RAM (i.e., min 4GB total)
+  * 64 bit operating system and the latest Java runtime
+  * 3 GB available RAM (i.e., min 4GB total)
   * GPU with DirectX/OpenGL hardware acceleration
   * 2 GHz Dual Core CPU
 
