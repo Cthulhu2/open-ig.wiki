@@ -1,4 +1,25 @@
+# Any platform 
 
+## Out of memory errors, slowdowns, hangs
+
+The game may experience crashes, slowdowns or even hangs when:
+
+- playing for a tens of hours,
+- having dozens of fleets,
+- having over hundred, fully built-up planets, or
+- playing a skirmish game with hundreds of planets.
+
+These can be possibly resolved by increasing the game's allowed memory usage via the Launcher:
+
+**Other options > Run Settings**
+
+![image](https://github.com/akarnokd/open-ig/blob/master/doc/launcher_memory_settings.png?raw=true)
+
+or via the JVM command line argument `-Xmx`
+
+```
+java -Xmx2G -jar open-ig-xxxx.jar -memonce
+```
 
 # Linux #
 
