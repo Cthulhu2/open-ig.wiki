@@ -35,5 +35,9 @@ Double click on the file, or in command line, type:
 java -jar open-ig-launcher.jar
 ```
 
+## Troubleshooting ##
+
+Some systems and configurations may not run the game properly. Please refer to the [[Troubleshooting]] guide for workarounds and resolutions.
+
 # About the author #
 I have a Ph.D in Engineering Sciences and I'm specializing in Production Informatics, Supply Chains and Manufacturing Execution Systems.
