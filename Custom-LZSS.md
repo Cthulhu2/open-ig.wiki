@@ -9,7 +9,7 @@ The custom thing about this decompressor is that it stores the code/literal flag
 Here is a Java source for a method which decompresses this custom LZSS binary data.
 
 ```java
-public static void DecompressLZSS(byte[] data, byte[] out) {
+public static void decompressLZSS(byte[] data, byte[] out) {
 	int marker = 0;
 	int src = 0;
 	int dst = 0;
@@ -40,5 +40,6 @@ public static void DecompressLZSS(byte[] data, byte[] out) {
 		}
 	}
 }
-
 ```
+
+This is implemented in the tools class [LZSS.java](https://github.com/akarnokd/open-ig/blob/master/src/hu/openig/tools/ani/LZSS.java).
