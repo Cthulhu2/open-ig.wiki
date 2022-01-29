@@ -42,7 +42,7 @@ After the header there is usually one palette block which describes the actual R
 |`005`| The 0. color's Green component |
 |`006`| The 0. color's Blue component |
 |...|...|
-|{{{303}}| The 255. color's Blue component |
+|`303`| The 255. color's Blue component |
 
 It is not known whether an ANI file could contain multiple palette blocks or. The player automatically uses the new palette if it encounters one.
 
