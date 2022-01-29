@@ -20,3 +20,9 @@ The datastream has a control byte that tells what to do with the subsequent byte
 
 | Byte | Description |
 |--|--|
+|0| The following two bytes combined into an int16 (little endian) indicate how many subsequent values to copy to the output. |
+| 1..127 | The byte tells how many subsequent values to copy to the output. |
+| 128 | The following two bytes in the stream combined into an int16 (little endian) indicate how many bytes/pixels to skip in the output. |
+| 129..191 | The lower 6 bytes (byte & 0x3F) indicate how many bytes/pixels to skip in the output. |
+| 192 | The following two bytes in the stream combined into an int16 (little endian) indicates how many bytes/pixels to fill in, and the 3rd byte tells what value to use for filling. |
+| 193..255 | The lower 6 bytes (byte & 0x3F) indicate how many bytes/pixels to fill in and the subsequent byte tells what value to use for filling in. |
