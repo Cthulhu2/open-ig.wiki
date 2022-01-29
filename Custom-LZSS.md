@@ -8,7 +8,7 @@ The custom thing about this decompressor is that it stores the code/literal flag
 
 Here is a Java source for a method which decompresses this custom LZSS binary data.
 
-```
+```java
 public static void DecompressLZSS(byte[] data, byte[] out) {
 	int marker = 0;
 	int src = 0;
