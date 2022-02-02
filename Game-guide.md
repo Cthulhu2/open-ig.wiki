@@ -14,11 +14,13 @@
 | CTRL+3 | Bridge | Switch to Game Level 3 |
 | CTRL+4 | Bridge | Switch to Game Level 4 |
 | CTRL+5 | Bridge | Switch to Game Level 5 |
+| CTRL+6 | Starmap | Show custom balance settings dialog |
 | CTRL+7 | Any | Set difficulty to EASY |
 | CTRL+8 | Any | Set difficulty to NORMAL |
 | CTRL+9 | Any | Set difficulty to HARD |
 | CTRL+N | Colony | Toggle display of building names |
 | CTRL+B | Colony | Toggle build mode |
+| P | Colony | Toggle pavement mode |
 | S | Colony, Ground war, Spacewar | Stop selected units |
 | BACKSPACE | Ground war, Spacewar | TEST: Quit the battle instantly |
 | A | Starmap | Fleet attack mode |
