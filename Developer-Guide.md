@@ -1,8 +1,6 @@
-
-
 # Introduction #
 
-The page aims to detail how to start developing in the Open Imperium Galactica project.
+The page aims to detail how to start developing in the **Open Imperium Galactica** project.
 
 # Setting up the development environment #
 
@@ -12,21 +10,25 @@ The page aims to detail how to start developing in the Open Imperium Galactica p
 
 ## Main software requirements ##
 
-Download and install the latest [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (JDK), version 7 or later, from Oracle. 64 bit recommended
+Download and install the latest [Java Development Kit](https://adoptium.net/) (JDK), version 8 or later. 64 bit recommended. I also recommend JDK 17 or later as it appears to perform better regarding both the game logic and the Swing 2D rendering.
 
-Download and install the latest [Eclipse Integrated Development Environment](http://eclipse.org/downloads/) (IDE), version 4.4 as of now. The standard **Eclipse IDE for Java Developers** version is enough. 64 bit recommended.
+Download and install the latest [Eclipse Integrated Development Environment](http://eclipse.org/downloads/) (IDE), version 4.22.0 as of now. The standard **Eclipse IDE for Java Developers** version is enough. 64 bit recommended.
 
 ## Eclipse plugins ##
 
-You'll need a plugin to interact with the SVN of the project. I recommend using the [Subclipse plugin](http://subclipse.tigris.org/servlets/ProjectProcess?pageID=p4wYuA), version 1.8 (I had trouble with newer versions). If you are using the 64 bit, install the plugin with the SVNKit because the JavaHL has many limitations.
+The source files are hosted in a Git repository and no separate plugin is required for that. (It used to be hosted as an SVN back in the Google Code days which did require a separate plugin.)
 
 The [Eclipse-CS](http://eclipse-cs.sourceforge.net/downloads.html) plugin is required to ensure the coding style in the project.
 
-## SVN checkout ##
+## Git checkout ##
 
-Checkout the project from http://open-ig.googlecode.com/svn/trunk/open-ig into your workspace. You should now see the `src`, `audio`, `data` and other directories in the project.
+Checkout the project from https://github.com/akarnokd/open-ig.git into your workspace. You should now see the `src`, `audio`, `data` and other directories in the project.
 
-To add the game videos, create a new directory named `video` in the project root. Download all open-ig-video named files from the project's [download page](https://code.google.com/p/open-ig/downloads/list) or better yet, install the game by the usual means into some directory by using the Launcher. Extract the zip files into the new `video` directory. You should see the `en`, `hu`, `generic`, etc. subdirectories.
+```
+git clone https://github.com/akarnokd/open-ig.git
+```
+
+To add the game videos, create a new directory named `video` in the project root. From the `install` folder, unzip all files with `open-ig-video` in their name. Once done, you should see the `en`, `hu`, `generic`, etc. subdirectories.
 
 ## Activating Checkstyle ##
 
@@ -48,7 +50,7 @@ On the right, switch to **Arguments** and enter `-memonce` into the **Program ar
 
 Now if you set a breakpoint in `Startup.main`, you should get the application stop there.
 
-Note that the current requirements for the game is to run with **768MB** Java memory. When doing code changes while debugging the game, that amount is usually inadequate, thus the 1GB. Generally, if you do developments that increase the memory consumption of the game, you should always test the game with the **-Xmx768M** settings.
+Note that the current requirements for the game is to run with **832MB** Java memory. When doing code changes while debugging the game, that amount is usually inadequate, thus the 1GB. Generally, if you do developments that increase the memory consumption of the game, you should always test the game with the **-Xmx832M** settings.
 
 # Points of interest #
 
@@ -70,6 +72,6 @@ This is a simple list of where things can be found in the source code. I'll omit
 | Drawing text | TextRenderer |
 | User interface | UIComponent, UIContainer, UIMouse, ScreenBase |
 | General keyboard management | GameKeyManager |
-| Game mechanics | Simulator, !Radar |
+| Game mechanics | Simulator, Radar |
 | AI | AI, AITrader, AIPirate, AIUser, `*`Planner |
 | Main campaign scripts | Mission`*` |
